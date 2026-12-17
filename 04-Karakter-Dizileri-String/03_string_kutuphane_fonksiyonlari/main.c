@@ -11,7 +11,7 @@ int main() {
     printf("Soyadinizi giriniz: ");
     scanf("%49s", soyad);
 
-    // Kopyalama ve birlestirme
+
     strcpy(tamAd, ad);
     strcat(tamAd, " ");
     strcat(tamAd, soyad);
@@ -22,7 +22,7 @@ int main() {
     printf("Karakter Sayisi : %lu\n", (unsigned long)strlen(tamAd));
     printf("Kopya           : %s\n", kopya);
 
-    // Karsilastirma
+
     if (strcmp(ad, soyad) == 0)
         printf("Ad ve soyad aynidir.\n");
     else
