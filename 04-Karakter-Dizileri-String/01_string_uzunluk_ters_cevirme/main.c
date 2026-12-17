@@ -8,7 +8,7 @@ int main() {
     printf("Bir metin giriniz: ");
     fgets(metin, sizeof(metin), stdin);
 
-    // Satir sonu ('\n') ve bitis ('\0') karakterlerini saymadan uzunlugu bul
+
     while (metin[uzunluk] != '\0' && metin[uzunluk] != '\n') {
         uzunluk++;
     }
